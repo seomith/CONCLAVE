@@ -1,0 +1,27 @@
+# Local runtime state and orchestration traffic
+orchestrator/state.md
+orchestrator/history.md
+orchestrator/sessions.md
+orchestrator/inbox/*
+orchestrator/outbox/*
+orchestrator/archive/*
+!orchestrator/inbox/.gitkeep
+!orchestrator/outbox/.gitkeep
+!orchestrator/archive/.gitkeep
+
+# Browser/account artifacts
+**/*cookie*
+**/*token*
+**/*session*
+**/*credential*
+**/*auth*
+
+# Logs, caches, and local tooling output
+*.log
+.cache/
+.tmp/
+tmp/
+dist/
+node_modules/
+__pycache__/
+.venv/
